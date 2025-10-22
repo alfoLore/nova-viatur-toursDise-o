@@ -3,8 +3,8 @@
 
 :root {
 	/* COLORS */
-	--primary-color: #ff8126;
-	--text-color: #505050;
+	--primary-color: #e7d7ff;
+	--text-color: #5a5a5a;
 	--text-color-dark: #2c2c2c;
 
 	/* FUENTES */
@@ -23,7 +23,7 @@
 
 body {
 	font-family: var(--text-font);
-	background-color: #f5f5f5;
+	background-color: #ffffff;
 
 	&.no-scroll {
 		overflow: hidden;
